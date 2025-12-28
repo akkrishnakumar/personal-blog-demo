@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon | Personal Blog</title>
+    <meta name="description"
+        content="Something amazing is in the works. Stay tuned for a new personal blog experience.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        <div class="glass-card">
+            <h1>Coming Soon</h1>
+            <p>I'm crafting a new space for thoughts, code, and creativity. Be the first to know when it goes live.</p>
+
+            <form class="email-form" onsubmit="event.preventDefault();">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Notify Me</button>
+            </form>
+
+            <div class="social-links">
+                <!-- Lucide icons will render here -->
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <i data-lucide="twitter"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="GitHub">
+                    <i data-lucide="github"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="LinkedIn">
+                    <i data-lucide="linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
